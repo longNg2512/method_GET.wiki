@@ -90,3 +90,11 @@
 
 ![image](https://user-images.githubusercontent.com/117807065/203074142-eefd6ad1-0c66-43d6-a6f3-9fb281320bc6.png)
 
+11. File Data Container.js
+
+![image](https://user-images.githubusercontent.com/117807065/203074480-3393a65d-9515-457c-b9d7-191ad3283b38.png)
+
+12. File fetchAPI.js
+
+![image](https://user-images.githubusercontent.com/117807065/203074589-b5680d6e-45c2-409c-a47f-185d652b55a8.png)
+
