@@ -21,7 +21,7 @@
 
 ![image](https://user-images.githubusercontent.com/117807065/203045394-df69cf6b-9c4b-4e01-a9be-c38e74f2279d.png)
 
-- Sau khi có thông báo trên là quá trình tải về đã thành công. Gõ `nvm use 14.17.3` để bản `Node Version 14.17.3` được sử dụng trên máy của bạn.
+- Sau khi có thông báo trên là quá trình tải về đã thành công. Gõ `nvm use 14.17.3` để bản `NodeJS Version 14.17.3` được sử dụng trên máy của bạn.
 
 ![image](https://user-images.githubusercontent.com/117807065/203046246-7e1008f8-147e-4fc7-8c5c-83d645db7802.png)
 
