@@ -41,3 +41,9 @@
 ![image](https://user-images.githubusercontent.com/117807065/203057671-ba0fc4dc-9387-4e18-bb75-07bfb564ef66.png)
 
 ![image](https://user-images.githubusercontent.com/117807065/203058211-b658bae3-c2de-4211-bdfc-c7df9300ba9f.png)
+
+
+## Cài đặt thư viện
+- Ở `folder eledevo_test` mở một cửa sổ `Command Prompt` mới và nhập `npm install redux redux-saga react-redux redux-logger react-router-dom`
+
+![image](https://user-images.githubusercontent.com/117807065/203059427-6c946496-9db5-4ba7-b2fc-c5375743ef47.png)
