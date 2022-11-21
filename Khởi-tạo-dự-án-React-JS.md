@@ -60,7 +60,7 @@
 
 3. Tạo các `file` như sau:
 
-![image](https://user-images.githubusercontent.com/117807065/203062168-a680adf2-ed2d-4bbf-85ef-da4d451e68ff.png)
+![image](https://user-images.githubusercontent.com/117807065/203066358-beb74041-0f9a-4a0b-abe0-3a1e15ae4b0d.png)
 
 4. Trong `folder src`, nhấp chuột phải và chọn `New Folder...` để tạo một `folder` mới trong `folder src`
 
@@ -74,8 +74,15 @@
 
 ![image](https://user-images.githubusercontent.com/117807065/203063244-f80528b0-c64c-457d-8ac9-0f4c72da9742.png)
 
-7. Vào file index.js`` trong `folder src` nhập đoạn code sau: 
+7. Vào file `index.js` trong `folder src` nhập đoạn code sau: 
 
 ![image](https://user-images.githubusercontent.com/117807065/203064035-9493724b-ba9d-4378-b6b5-da904f79e719.png)
 
+8. File constants.js
+
+![image](https://user-images.githubusercontent.com/117807065/203065623-ff2e3527-b721-42cd-befe-22ccc325cfd6.png)
+
+9. File dataAction.js
+
+![image](https://user-images.githubusercontent.com/117807065/203065869-50c2effa-ac73-4b50-b45d-c16b372ae739.png)
 
