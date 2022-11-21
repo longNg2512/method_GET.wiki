@@ -14,7 +14,10 @@
 
 ![image](https://user-images.githubusercontent.com/117807065/203043497-bb2f5198-fce2-49e2-a3fe-a3fc7552c314.png)
 
-- Các bạn tiếp tục gõ `nvm install 14.17.3` để tải về phiên bản `Node Version 14.17.3`.
+## Cài đặt `NodeJS` phiên bản `14.17.3`
+
+- Mở `Command Prompt` bằng quyền `administrator`.
+- Gõ `nvm install 14.17.3` để tải về phiên bản `Node Version 14.17.3`.
 
 ![image](https://user-images.githubusercontent.com/117807065/203045394-df69cf6b-9c4b-4e01-a9be-c38e74f2279d.png)
 
