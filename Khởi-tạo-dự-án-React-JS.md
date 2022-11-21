@@ -84,5 +84,9 @@
 
 9. File dataAction.js
 
-![image](https://user-images.githubusercontent.com/117807065/203065869-50c2effa-ac73-4b50-b45d-c16b372ae739.png)
+![image](https://user-images.githubusercontent.com/117807065/203073860-23d798c5-3598-4627-97a2-3fd4664f6dad.png)
+
+10. File DataComponent.js
+
+![image](https://user-images.githubusercontent.com/117807065/203074142-eefd6ad1-0c66-43d6-a6f3-9fb281320bc6.png)
 
