@@ -47,3 +47,32 @@
 - Ở `folder eledevo_test` mở một cửa sổ `Command Prompt` mới và nhập `npm install redux redux-saga react-redux redux-logger react-router-dom`
 
 ![image](https://user-images.githubusercontent.com/117807065/203059427-6c946496-9db5-4ba7-b2fc-c5375743ef47.png)
+
+
+## Tạo các `folder` và `file` cho dự án
+1. Mở dự án bằng `Visual Studio Code` bằng cách nhập mở `Command Prompt` và nhập `code .`. Nếu chưa có `Visual Studio Code` bạn có thể tải về và cài đặt [tại đây!](https://code.visualstudio.com/download).
+
+2. Trong `folder src`, nhấp chuột phải và chọn `New File...` để tạo một `file` mới trong `folder src`
+
+![image](https://user-images.githubusercontent.com/117807065/203062310-13b0f362-4b75-4916-978f-ec75dff0124b.png)
+
+3. Tạo các `file` như sau:
+
+![image](https://user-images.githubusercontent.com/117807065/203062168-a680adf2-ed2d-4bbf-85ef-da4d451e68ff.png)
+
+4. Trong `folder src`, nhấp chuột phải và chọn `New Folder...` để tạo một `folder` mới trong `folder src`
+
+![image](https://user-images.githubusercontent.com/117807065/203061312-229d69ee-c31d-41eb-9a90-bcb2e63d74d0.png)
+
+5. Tạo mới các `folder` trong `folder src` như sau:
+
+![image](https://user-images.githubusercontent.com/117807065/203061631-5c4b62bc-c6ee-4826-a150-bfd2af97fabb.png)
+
+6. Tạo mới các `file` trong các `folder` mình vừa tạo như sau:
+
+![image](https://user-images.githubusercontent.com/117807065/203063244-f80528b0-c64c-457d-8ac9-0f4c72da9742.png)
+
+7. Vào file index.js`` trong `folder src` nhập đoạn code sau: 
+
+![image](https://user-images.githubusercontent.com/117807065/203063852-680f4cdc-8ccd-41cc-81a3-38f16f7c6910.png)
+
