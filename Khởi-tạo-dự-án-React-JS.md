@@ -50,6 +50,8 @@
 
 
 ## Tạo các `folder` và `file` cho dự án
+
+**Lưu ý: Trong Java Script có phân biệt chữ hoa và chữ thường, yêu cầu các bạn nhập chính xác!**
 1. Mở dự án bằng `Visual Studio Code` bằng cách nhập mở `Command Prompt` và nhập `code .`. Nếu chưa có `Visual Studio Code` bạn có thể tải về và cài đặt [tại đây!](https://code.visualstudio.com/download).
 
 2. Trong `folder src`, nhấp chuột phải và chọn `New File...` để tạo một `file` mới trong `folder src`
@@ -74,5 +76,6 @@
 
 7. Vào file index.js`` trong `folder src` nhập đoạn code sau: 
 
-![image](https://user-images.githubusercontent.com/117807065/203063852-680f4cdc-8ccd-41cc-81a3-38f16f7c6910.png)
+![image](https://user-images.githubusercontent.com/117807065/203064035-9493724b-ba9d-4378-b6b5-da904f79e719.png)
+
 
