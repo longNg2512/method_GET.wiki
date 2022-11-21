@@ -98,3 +98,55 @@
 
 ![image](https://user-images.githubusercontent.com/117807065/203074589-b5680d6e-45c2-409c-a47f-185d652b55a8.png)
 
+13. File dataSaga.js
+
+![image](https://user-images.githubusercontent.com/117807065/203078648-69b9e341-3017-4622-b2d1-0787742fccf2.png)
+
+14. File index.js (Saga)
+
+![image](https://user-images.githubusercontent.com/117807065/203078752-bd3e018e-d43c-48e2-be0b-0588ec470e42.png)
+
+15. File dataReducer.js
+
+![image](https://user-images.githubusercontent.com/117807065/203079084-d25a0fdb-91d2-4293-a288-7222e16693a7.png)
+
+![image](https://user-images.githubusercontent.com/117807065/203079145-830600be-7437-4e3e-bf4c-805d4aa25a19.png)
+
+16. File index.js (Reducer)
+
+![image](https://user-images.githubusercontent.com/117807065/203079264-65813746-dec0-4e2c-8519-267be10d0557.png)
+
+17. File db.json
+
+![image](https://user-images.githubusercontent.com/117807065/203079391-49873d10-bf91-4b77-851b-67a602f4562f.png)
+
+18. File Router.js
+
+![image](https://user-images.githubusercontent.com/117807065/203079637-3903dea3-a4cb-4e6a-a2c6-e20084983344.png)
+
+19. File Home.js
+
+![image](https://user-images.githubusercontent.com/117807065/203079772-aad6a894-ae8d-40ae-89c9-4f83c06b35b4.png)
+
+20. File DataPage.js
+
+![image](https://user-images.githubusercontent.com/117807065/203079884-c91d4652-4c0c-4c39-9aaf-971f556ba01a.png)
+
+21. File index.js (Pages)
+
+![image](https://user-images.githubusercontent.com/117807065/203079984-fa5ddcbf-90ca-45de-9862-1fdd0cf77b35.png)
+
+
+## Chạy dự án
+1. Vào `folder eledevo_test` mở `Command Prompt` nhập `npm start` rồi nhấn `Enter`
+2. Để chạy `db.json`, vào folder src trong `folder eledevo_test`, mở `Command Prompt` nhập `json-server -p 3001 db.json`
+
+![image](https://user-images.githubusercontent.com/117807065/203081334-024b2431-06c2-43d7-aea0-da6ef59998ae.png)
+
+
+3. Nếu trong trình duyệt web hiện ra như thế này thì chúc mừng bạn 🎉🎉🎉
+
+![image](https://user-images.githubusercontent.com/117807065/203081165-cc29c091-26a0-476f-b0f1-8232d0fb8942.png)
+
+![image](https://user-images.githubusercontent.com/117807065/203081503-2771bdee-7237-4d06-b50d-f7d80b8a2b1c.png)
+
