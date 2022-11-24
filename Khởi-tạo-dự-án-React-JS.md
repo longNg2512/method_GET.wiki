@@ -136,6 +136,10 @@
 
 ![image](https://user-images.githubusercontent.com/117807065/203079984-fa5ddcbf-90ca-45de-9862-1fdd0cf77b35.png)
 
+22. File App.js
+
+![image](https://user-images.githubusercontent.com/117807065/203701291-7c959887-d24a-4078-aa43-0fef3818083f.png)
+
 
 ## Chạy dự án
 1. Vào `folder eledevo_test` mở `Command Prompt` nhập `npm start` rồi nhấn `Enter`
